@@ -2,7 +2,7 @@
 
 ## Installation Guides
 
-SAP NetWeaver IdM Management Console  
+[SAP NetWeaver IdM Management Console](https://github.com/FlyingHoodman/Repository/wiki/SAP-NetWeaver-IdM-Management-Console) 
 [Eclipse](https://github.com/FlyingHoodman/Repository/wiki/Eclipse)
 
 
