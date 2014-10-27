@@ -9,7 +9,7 @@
 
 ## Development
 
-https://github.com/FlyingHoodman/Repository/wiki/RestAPI  
+[RestAPI](https://github.com/FlyingHoodman/Repository/wiki/RestAPI)  
 SAPUI5  
 
  
