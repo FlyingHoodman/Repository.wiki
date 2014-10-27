@@ -4,7 +4,7 @@ https://www.eclipse.org/downloads/
 Datei entpacken und eclipse.exe öffnen
 
 
-## JavaScript for Eclipse
+### JavaScript for Eclipse
 In Eclipse:  Help --> Eclipse Marketplace...:
 Nach "JavaScript" suchen und das PlugIn "JSDT jQuery 1.7.x" suchen und installieren.
 Nach dem Neustarten von Eclipse kann in der rechten oberen Fensterseite unter "Open Perspective" die JavaScript-Umgebung ausgewählt und geöffnet werden.
