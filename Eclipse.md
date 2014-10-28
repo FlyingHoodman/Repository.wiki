@@ -11,7 +11,9 @@ Nach dem Neustarten von Eclipse kann in der rechten oberen Fensterseite unter "O
 
 ### SAPUI5 PlugIn
 In Eclipse:  Help --> Install New Software...: 
-Unter "Work with:" den Link  https://tools.hana.ondemand.com/luna  einfügen und bestätigen.
+Unter "Work with:" den Link  
+https://tools.hana.ondemand.com/luna  
+einfügen und bestätigen.
 Es sollten 5 Packages zur Installation angezeigt werden. Für die SAPUI5-Unterstützung wird insbesonders
 das Package "UI Development Toolkit for HTML5" benötigt.  
 
