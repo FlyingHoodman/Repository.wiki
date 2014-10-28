@@ -15,7 +15,12 @@ Rechtsklick auf den "trunk"-Ordner -> SVN Import.
 Im erscheinenden Menü den Pfad zum zu importierenden Projekt angeben und starten.  
 Danach sollte das Projekt im trunk-Ordner vorhanden sein.  
 
-### In Eclipse einbinden
+### Lokale Work Copy in Eclipse einbinden
+
+Um das Projekt in Eclipse als Work Copy anzulegen, müssen folgende Schritte durchgeführt werden:  
+1. in Eclipse: Rechtsklick auf Project Explorer: Import -> SVN -> Checkout Projects from SVN.  
+2. Darin muss das Repository ausgewählt und darin der trunk-Ordner ausgewählt werden.  
+3. Im weiteren Schritt wird noch der Zielordner angegeben, in dem die Work Copy liegen soll.  
 
 
 
