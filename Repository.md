@@ -26,7 +26,7 @@ Um das Projekt in Eclipse als Work Copy anzulegen, müssen folgende Schritte dur
 
 ### Subclipse Benutzung  
 
-Um Änderungen an das Repository zu übermitteln, muss man auf mit rechtsklick auf des Repository klicken.
+Um Änderungen an das Repository zu übermitteln, muss man mit Rechtsklick auf des Repository klicken.
 Dann Team -> Commit..  
 Im neu erscheinenden Fenster kann nun noch ein Kommentar zu den Änderungen verfasst werden und dann die Changes abschickt werden.  
 
