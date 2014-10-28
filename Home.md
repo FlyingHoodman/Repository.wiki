@@ -15,7 +15,8 @@
 
 
 ## Anderes
-[Lokales SVN erstellen](https://github.com/FlyingHoodman/Repository/wiki/Lokales-SVN-erstellen)
+[Lokales SVN erstellen](https://github.com/FlyingHoodman/Repository/wiki/Lokales-SVN-erstellen)  
+[Ordnerfreigabe Server](https://github.com/FlyingHoodman/Repository/wiki/Ordnerfreigabe-Server)
 
 
 
