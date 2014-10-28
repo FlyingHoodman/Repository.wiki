@@ -21,7 +21,12 @@ Um das Projekt in Eclipse als Work Copy anzulegen, müssen folgende Schritte dur
 1. in Eclipse: Rechtsklick auf Project Explorer: Import -> SVN -> Checkout Projects from SVN.  
 2. Darin muss das Repository ausgewählt und darin der trunk-Ordner ausgewählt werden.  
 3. Im weiteren Schritt wird noch der Zielordner angegeben, in dem die Work Copy liegen soll.  
-
+4. Eclipse importiert nun das Projekt.
 
 
 ### Subclipse Benutzung  
+
+Um Änderungen an das Repository zu übermitteln, muss man auf mit rechtsklick auf des Repository klicken.
+Dann Team -> Commit..  
+Im neu erscheinenden Fenster kann nun noch ein Kommentar zu den Änderungen verfasst werden und dann die Changes abschickt werden.  
+
