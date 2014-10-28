@@ -10,7 +10,9 @@
 
 [RestAPI](https://github.com/FlyingHoodman/Repository/wiki/RestAPI)  
 [SAPUI5](https://github.com/FlyingHoodman/Repository/wiki/SAPUI5)   
-[Richtlinien](https://github.com/FlyingHoodman/Repository/wiki/Richtlinien) 
+[Richtlinien](https://github.com/FlyingHoodman/Repository/wiki/Richtlinien)  
+[Entwicklung-mit-Eclipse](https://github.com/FlyingHoodman/Repository/wiki/Entwicklung-mit-Eclipse) 
+
 
 ## Anderes
 [Lokales SVN erstellen](https://github.com/FlyingHoodman/Repository/wiki/Lokales-SVN-erstellen)
