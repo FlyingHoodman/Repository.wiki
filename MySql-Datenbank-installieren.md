@@ -27,3 +27,10 @@ Root-Passwort festlegen
 
 ## 2.4. Neustart
 System neustarten: `sudo reboot`
+
+Falls bei statischer IP-Adresse nicht funktioniert:
+`nano etc/mysql/my.cnf`
+
+bind-adress = 127.0.0.0
+überschreiben mit
+bind-adress = 192.168.xxx.xxx
