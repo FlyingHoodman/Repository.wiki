@@ -26,4 +26,4 @@ Im Browser nun die IP-Adresse des Pi mit /phpinfo.php angeben.
 Root-Passwort festlegen
 
 ## 2.4. Neustart
-System neustarten: `sudo restart`
+System neustarten: `sudo reboot`
