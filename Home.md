@@ -19,8 +19,7 @@
 ## Anderes
 [Lokales SVN erstellen](https://github.com/FlyingHoodman/Repository/wiki/Lokales-SVN-erstellen)  
 [Ordnerfreigabe Server](https://github.com/FlyingHoodman/Repository/wiki/Ordnerfreigabe-Server)  
-[LaTeX](https://github.com/FlyingHoodman/Repository/wiki/LaTeX)
-      
+[LaTeX](https://github.com/FlyingHoodman/Repository/wiki/LaTeX)     
 [Web-Server einrichten](https://github.com/FlyingHoodman/Repository/wiki/Web-Server-einrichten-%28Pi%29)
 
 
