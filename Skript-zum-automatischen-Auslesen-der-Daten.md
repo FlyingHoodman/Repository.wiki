@@ -1,1 +1,1 @@
-Skript zum automatischen Auslesen der Daten
+https://www.vb-paradise.de/index.php/Thread/81938-Werte-aus-einer-Webseite-auslesen/
