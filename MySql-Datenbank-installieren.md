@@ -13,3 +13,4 @@
 Zum Schließen und speichern der Datei **Strg + X** drücken.
 Speichern ohne Verlassen: **Strg + O**   
 
+Im Browser nun die IP-Adresse des Pi mit /phpinfo.php angeben.
