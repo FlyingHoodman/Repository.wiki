@@ -62,7 +62,7 @@ extension=mysql.so
 ## 3.7. Installation testen
 Wir rufen die Adresse http://ip-adresse-deines-pis/phpmyadmin/  auf und prüfen ob die Installation erfolgreich war
 
-## Test nicht erfolgreich?
+## 3.8. Test nicht erfolgreich?
 Falls der Browser nichts anzeigt versuche das Problem mit Folgendem Code zu beheben.
 `ln -s /etc/phpmyadmin/apache.conf /etc/apache2/conf.d/phpmyadmin.conf`
 
