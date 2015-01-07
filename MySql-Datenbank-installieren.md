@@ -77,13 +77,13 @@ Falls es jetzt immer noch nicht funktioniert bitte neu starten mit und danach wi
 ## 4.2. Symlink auf /etc/phpmyadmin/apache.conf
 `sudo nano /etc/apache2/conf.d/phpmyadmin.conf`
 ## 4.3. Datei folgendermaßen anpassen:
-`<Directory /usr/share/phpmyadmin>
-        Options FollowSymLinks
-        DirectoryIndex index.php
-        Order Deny,Allow
-        Deny from all
-        Allow from 192.168.2.0/24  <- Hier natürlich euer Netzwerk rein
-        <IfModule mod_php5.c>`
+`<Directory /usr/share/phpmyadmin>`
+`        Options FollowSymLinks`
+`        DirectoryIndex index.php`
+`        Order Deny,Allow`
+`        Deny from all`
+`        Allow from 192.168.2.0/24  <- Hier natürlich euer Netzwerk rein`
+`        <IfModule mod_php5.c>`
 ## 4.4. Datei speichern
 ## 4.5. Apache restarten
 `/etc/init.d/apache2 restart` 
