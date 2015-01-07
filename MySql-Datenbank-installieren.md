@@ -62,5 +62,30 @@ extension=mysql.so
 ## 3.7. Installation testen
 Wir rufen die Adresse http://ip-adresse-deines-pis/phpmyadmin/  auf und prüfen ob die Installation erfolgreich war
 
+## Test nicht erfolgreich?
+Falls der Browser nichts anzeigt versuche das Problem mit Folgendem Code zu beheben.
+`ln -s /etc/phpmyadmin/apache.conf /etc/apache2/conf.d/phpmyadmin.conf`
+
+Nun noch die Änderungen neu laden und wie in Schritt 3.7 testen
+`/etc/init.d/apache2 reload`
+
+Falls es jetzt immer noch nicht funktioniert bitte neu starten mit und danach wie in Schritt 7 testen.
+`sudo reboot`
+
+4. phpMyAdmin nur aus dem lokalen Netzwerk erreichbar machen
+4.1. Anmelden per SSH am Pi
+4.2. Symlink auf /etc/phpmyadmin/apache.conf
+`sudo nano /etc/apache2/conf.d/phpmyadmin.conf`
+4.3. Datei folgendermaßen anpassen:
+`<Directory /usr/share/phpmyadmin>
+        Options FollowSymLinks
+        DirectoryIndex index.php
+        Order Deny,Allow
+        Deny from all
+        Allow from 192.168.2.0/24  <- Hier natürlich euer Netzwerk rein
+        <IfModule mod_php5.c>`
+4.4. Datei speichern
+4.5. Apache restarten
+`/etc/init.d/apache2 restart` 
 
 
