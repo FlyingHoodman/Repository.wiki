@@ -94,4 +94,30 @@ Falls es jetzt immer noch nicht funktioniert bitte neu starten mit und danach wi
 ## 4.5. Apache restarten
 `/etc/init.d/apache2 restart` 
 
+# 5. FTP-Server installieren
+## 5.1. ProFTPD installieren
+`sudo apt-get install proftpd`
 
+## 5.2. Konfiguration bearbeiten
+Wir begeben uns in den Ordner** /etc/proftpd/** und bearbeiten die **proftpd.conf**
+`sudo nano /etc/proftpd/proftpd.conf`
+
+## 5.3. Virtuellen User erstellen
+Da wir virtuelle User vorziehen fügen wir folgenden Code ein:
+`DefaultRoot ~`
+`AuthOrder              mod_auth_file.c  mod_auth_unix.c`
+`AuthUserFile /etc/proftpd/ftpd.passwd`
+`AuthPAM off`
+`RequireValidShell off`
+
+Wir erstellen nun einen virtuellen User mit dem namen piforum für das Verzeichnis /var/www. Für die nötigen Lese/-Schreibrechte geben wir dem virtuellen User mit dem Parameter --uid und --gid die Rechte des Users "www-data". Mit dem Befehl "id www-data" erfahrt ihr die User/-Ggruppen ID.
+Ihr werdet aufgefordert ein Passwort zu vergeben.
+`sudo ftpasswd --passwd --name piforum --uid 33 --gid 33 --home /var/www/ --shell /bin/false`
+
+## 5.4. Server neustarten
+`sudo /etc/init.d/proftpd restart`
+
+ggf. Lese/ - Schreibrechte setzen
+`chmod g+s /var/www`
+`chmod 775 /var/www`
+`chown -R www-data:www-data /var/www`
