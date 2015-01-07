@@ -1,0 +1,1 @@
+Skript zum automatischen Auslesen der Daten
