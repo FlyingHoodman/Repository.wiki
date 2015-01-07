@@ -34,3 +34,33 @@ Falls bei statischer IP-Adresse nicht funktioniert:
 bind-adress = 127.0.0.0
 überschreiben mit
 bind-adress = 192.168.xxx.xxx
+
+# 3. phpMyAdmin installieren
+## 3.1. Root-Rechte holen
+`sudo bash`
+
+## 3.2. phpMyAdmin installieren
+`apt-get install libapache2-mod-auth-mysql php5-mysql phpmyadmin`
+
+## 3.3. phpMyAdmin auf Apache konfigurieren
+apache2 auswählen
+
+## 3.4. Datenbanken automatisch erstellen
+Das System benötigt ein paar Datenbanken für die korrekte Funktion. Mit YES bestätigen
+
+## 3.5. Passwort für phpMyAdmin und Datenbankenserver
+Passwort, welches für die Installation von MySql verwendet wurde, angeben
+Als nächstes ein Passwort für den phpMyAdmin Zugang festlegen und bestätigen
+
+## 3.6. Apache mit phpMyAdmin verbinden
+Nun müssen wir die php.ini Datei ändern damit phpMyAdmin auch mit Apache verknüpft werden kann
+Dazu benutzten wir den Nano Editor:
+`sudo nano /etc/php5/apache2/php.ini`
+Folgenden Coden in die php.ini eintragen:
+extension=mysql.so
+
+## 3.7. Installation testen
+Wir rufen die Adresse http://ip-adresse-deines-pis/phpmyadmin/  auf und prüfen ob die Installation erfolgreich war
+
+
+
