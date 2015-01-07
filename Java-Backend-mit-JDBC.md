@@ -17,4 +17,4 @@
 `"INSERT INTO player VALUES(NAME,RATING)"`
 
 ### Spielerpreis aktualisieren/erweitern
-'"INSERT INTO player_price(NAME,PRICE,DATE)"'
+`"INSERT INTO player_price(NAME,PRICE,DATE)"`
