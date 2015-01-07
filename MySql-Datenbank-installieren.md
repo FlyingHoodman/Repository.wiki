@@ -14,3 +14,16 @@ Zum Schließen und speichern der Datei **Strg + X** drücken.
 Speichern ohne Verlassen: **Strg + O**   
 
 Im Browser nun die IP-Adresse des Pi mit /phpinfo.php angeben.
+
+# 2. MySql installieren
+## 2.1. Root-Rechte holen
+`sudo bash`
+
+## 2.2. MySql installieren
+`apt-get install mysql-server mysql-client php5-mysql` 
+
+## 2.3. Passwort festlegen
+Root-Passwort festlegen
+
+## 2.4. Neustart
+System neustarten: `sudo restart`
