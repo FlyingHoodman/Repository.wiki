@@ -72,11 +72,11 @@ Nun noch die Änderungen neu laden und wie in Schritt 3.7 testen
 Falls es jetzt immer noch nicht funktioniert bitte neu starten mit und danach wie in Schritt 7 testen.
 `sudo reboot`
 
-4. phpMyAdmin nur aus dem lokalen Netzwerk erreichbar machen
-4.1. Anmelden per SSH am Pi
-4.2. Symlink auf /etc/phpmyadmin/apache.conf
+# 4. phpMyAdmin nur aus dem lokalen Netzwerk erreichbar machen
+## 4.1. Anmelden per SSH am Pi
+## 4.2. Symlink auf /etc/phpmyadmin/apache.conf
 `sudo nano /etc/apache2/conf.d/phpmyadmin.conf`
-4.3. Datei folgendermaßen anpassen:
+## 4.3. Datei folgendermaßen anpassen:
 `<Directory /usr/share/phpmyadmin>
         Options FollowSymLinks
         DirectoryIndex index.php
@@ -84,8 +84,8 @@ Falls es jetzt immer noch nicht funktioniert bitte neu starten mit und danach wi
         Deny from all
         Allow from 192.168.2.0/24  <- Hier natürlich euer Netzwerk rein
         <IfModule mod_php5.c>`
-4.4. Datei speichern
-4.5. Apache restarten
+## 4.4. Datei speichern
+## 4.5. Apache restarten
 `/etc/init.d/apache2 restart` 
 
 
